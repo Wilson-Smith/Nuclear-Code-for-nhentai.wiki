@@ -4,13 +4,13 @@ So, you're here.
 
 I don't know why are you here, but welcome.
 
-## How to open it
+### How to open it
 Run Foreground.py, yeah that's the way.
 
-## Usage
+### Usage
 You use it for searching random hentai-s, that's all.
 
-## Commands
+### Commands
 There is only one button, if you can't find it, please go see a doctor.
 
 ## Boring Stuff
