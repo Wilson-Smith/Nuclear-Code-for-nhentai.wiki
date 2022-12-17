@@ -1,5 +1,3 @@
-# Welcome to the Nuclear Codes for nhentai wiki!
-
 So, you're here.
 
 I don't know why are you here, but welcome.
