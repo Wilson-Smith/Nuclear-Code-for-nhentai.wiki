@@ -1,4 +1,4 @@
-# Welcome to the Nuclear-Code-for-nhentai wiki!
+# Welcome to the Nuclear Codes for nhentai wiki!
 
 So, you're here.
 
